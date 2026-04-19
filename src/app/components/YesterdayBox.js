@@ -144,12 +144,16 @@ const YesterdayBox = () => {
                 </li>
                 <li className="flex items-center space-x-4">
                     <p>&#8226;</p>
-                    <p className={text.className}> Interned @ MSI Data & Rockwell Automation</p>
+                    <p className={text.className}>Backend SWE @ Kohl&apos;s (supply-chain/pricing)</p>
                 </li>
                 <li className="flex items-center space-x-4">
                     <p>&#8226;</p>
-                    <p className={text.className}>Tutor @ Raider Center for Academic Success</p>
+                    <p className={text.className}> Interned @ MSI Data & Rockwell Automation</p>
                 </li>
+                {/* <li className="flex items-center space-x-4">
+                    <p>&#8226;</p>
+                    <p className={text.className}>Tutor @ Raider Center for Academic Success</p>
+                </li> */}
                 <li className="flex items-center space-x-4">
                     <p>&#8226;</p>
                     <p className={text.className}>Comp Sci @ Milwaukee School of Engineering</p>

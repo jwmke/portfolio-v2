@@ -12,7 +12,6 @@ import LeftTopBox from "./components/LeftTopBox";
 import RobotBox from "./components/RobotBox";
 import TodayBox from "./components/TodayBox";
 import YesterdayBox from "./components/YesterdayBox";
-import ZoomPaddingContainer from "./components/ZoomPaddingContainer";
 import VerticalNameTag from "./components/VerticalNameTag";
 import { MdRecycling } from "react-icons/md";
 import { PiIntersectThreeLight } from "react-icons/pi";
@@ -55,7 +54,6 @@ export default function Home() {
           </DiagonalCornerContainer>
         </div>
         <div className="min-[1921px]:hidden min-[650px]:flex hidden flex-col justify-center min-h-screen min-w-full">
-        {/* <ZoomPaddingContainer> */}
           <div className="py-2 px-2 min-[1921px]:hidden min-[650px]:flex hidden">
           <div className="w-6 h-full mt-[27rem] z-20 -right-[2px] top-[3px] relative transform translate-x-0">
             <LeftSideExtension />
@@ -160,7 +158,6 @@ export default function Home() {
             <RightSideExtension />
           </div>
         </div>
-        {/* </ZoomPaddingContainer> */}
         </div>
       </div>
     </div>

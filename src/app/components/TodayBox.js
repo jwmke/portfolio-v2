@@ -68,7 +68,7 @@ const TodayBox = () => {
         <div className="absolute left-[1.75rem] top-[5.25rem] min-[1400px]:hidden">
             <PolyCornerClip />
         </div>
-        <div className="absolute min-[1800px]:top-[8rem] min-[1650px]:top-[6rem] min-[1400px]:top-[5.5rem] top-[5rem] min-[750px]:w-full w-[150%] text-white 2xl:max-w-[calc(52.5vw-31.5rem)] ml-[5.5rem] left-10 min-[1400px]:left-[3.75rem] min-[1700px]:left-10 min-[1800px]:left-0 2xl:ml-3 text-xs">
+    <div className="absolute min-[1800px]:top-[8rem] min-[1650px]:top-[6rem] min-[1400px]:top-[5.5rem] top-[5rem] min-[750px]:w-full w-[150%] text-white 2xl:max-w-[calc(52.5vw-31.5rem)] ml-[5.5rem] left-10 min-[1400px]:left-[3.75rem] min-[1700px]:left-10 min-[1800px]:left-0 2xl:ml-3 text-xs">
             <ul className="space-y-0.5">
             <li className="flex items-center space-x-4">
                 <p>&#8226;</p>
@@ -89,9 +89,8 @@ const TodayBox = () => {
             <li className="flex items-center space-x-4 -ml-10">
                 <p>&#8226;</p>
                 <p className={text.className}>
-                Learning & building {' '}
-                <a href="https://bcibin.com" className="underline hover:text-teal-300" target="_blank" rel="noopener noreferrer">neurotech / BCIs</a>
-                {' in public'}
+                Making energy abundant at {' '}
+                <a href="https://www.radiantnuclear.com/" className="underline hover:text-teal-300" target="_blank" rel="noopener noreferrer">Radiant Nuclear</a>
                 </p>
             </li>
             <li className="flex items-center space-x-4 min-[1800px]:hidden -ml-[calc(1.25rem*3)]">
@@ -111,7 +110,9 @@ const TodayBox = () => {
             <li className="flex items-center space-x-4 min-[1800px]:hidden -ml-[calc(1.25rem*5)]">
                 <p>&#8226;</p>
                 <p className={text.className}>
-                Running trails, climbing rocks & weight training
+                Climbing the{' '}
+                <a href="https://socalhiker.net/a-six-pack-of-peaks/" className="underline hover:text-teal-300" target="_blank" rel="noopener noreferrer">Six-Pack</a>
+                {' and learning volleyball'}
                 </p>
             </li>
             </ul>
@@ -192,7 +193,9 @@ const TodayBox = () => {
                 </li>
                 <li className="flex items-center space-x-4 justify-end mr-10">
                     <p className={text.className}>
-                    Running trails, climbing rocks & weight training
+                    Climbing the{' '}
+                    <a href="https://socalhiker.net/a-six-pack-of-peaks/" className="underline hover:text-teal-300" target="_blank" rel="noopener noreferrer">Six-Pack</a>
+                    {' and learning volleyball'}
                     </p>
                     <p>&#8226;</p>
 
