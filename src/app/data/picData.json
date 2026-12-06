@@ -1,5 +1,9 @@
 [
     {
+        "name": "Mùa Mưa",
+        "route": "/gallery/asia"
+    },
+    {
         "name": "Modern Mythology",
         "route": "/gallery/greece"
     },

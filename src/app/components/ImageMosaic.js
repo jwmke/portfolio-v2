@@ -110,7 +110,7 @@ export default function ImageMosaic({ images, handleClick, max = 3 }) {
               fill
               src={image.src}
               alt={`Image ${i + 1}`}
-              className="object-cover rounded-lg"
+              className="object-cover"
               sizes="(max-width: 1200px) calc(100vw - 32px), 1168px"
             />
           </div>
