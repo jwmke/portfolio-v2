@@ -21,7 +21,7 @@ const VIETNAM = [
 
 
     // { src: '/img/asia_final/v01.JPG', height: 3, width: 2 },
-    { src: '/img/asia_final/v01_1.JPG', height: 5, width: 4, full: true },
+    { src: '/img/asia_final/v01_1.jpg', height: 5, width: 4, full: true },
 
 
     { src: '/img/asia_final/v01_2.JPG', height: 3, width: 2 },
