@@ -40,9 +40,9 @@ const VIETNAM = [
     { src: '/img/asia_final/v09.jpg', height: 2, width: 3 },
     
     { src: '/img/asia_final/v13.jpg', height: 2, width: 3 },
-    { src: '/img/asia_final/v20.JPG', height: 2, width: 3, full: true },
+    { src: '/img/asia_final/v20.jpg', height: 2, width: 3, full: true },
 
-    { src: '/img/asia_final/v16.jpg', height: 2, width: 3 },
+    { src: '/img/asia_final/v16.JPG', height: 2, width: 3 },
     { src: '/img/asia_final/v14.JPG', height: 2, width: 3 },
     
     { src: '/img/asia_final/v18.JPG', height: 9, width: 16, full: true },
