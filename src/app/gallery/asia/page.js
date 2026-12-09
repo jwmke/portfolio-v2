@@ -12,9 +12,11 @@ const text = Lato({
 });
 
 const VIETNAM = [
-    { src: '/img/asia_final/v02.jpg', height: 2, width: 3, full: true },
+    
+    { src: '/img/asia_final/v42.JPG', height: 9, width: 16, full: true },
+    
     { src: '/img/asia_final/v07.JPG', height: 3, width: 2 },
-    { src: '/img/asia_final/v03.JPG', height: 2, width: 3 },
+    { src: '/img/asia_final/v02.jpg', height: 2, width: 3 },
     
     { src: '/img/asia_final/v05.JPG', height: 2, width: 3 },
     { src: '/img/asia_final/v04.jpg', height: 1, width: 1 },
@@ -38,9 +40,9 @@ const VIETNAM = [
     { src: '/img/asia_final/v09.jpg', height: 2, width: 3 },
     
     { src: '/img/asia_final/v13.jpg', height: 2, width: 3 },
-    { src: '/img/asia_final/v16.JPG', height: 2, width: 3, full: true },
+    { src: '/img/asia_final/v20.JPG', height: 2, width: 3, full: true },
 
-    { src: '/img/asia_final/v20.jpg', height: 2, width: 3 },
+    { src: '/img/asia_final/v16.jpg', height: 2, width: 3 },
     { src: '/img/asia_final/v14.JPG', height: 2, width: 3 },
     
     { src: '/img/asia_final/v18.JPG', height: 9, width: 16, full: true },
@@ -77,11 +79,14 @@ const VIETNAM = [
     { src: '/img/asia_final/v43.JPG', height: 2, width: 3 },
     { src: '/img/asia_final/v44.JPG', height: 4, width: 5 },
     { src: '/img/asia_final/v45.JPG', height: 2, width: 3 },
-    { src: '/img/asia_final/v42.JPG', height: 9, width: 16, full: true },
+    
+    { src: '/img/asia_final/v03.jpg', height: 2, width: 3, full: true },
 ];
 const THAILAND = [
+    { src: '/img/asia_final/t54.JPG', height: 2, width: 3, full: true },
     { src: '/img/asia_final/t01.JPG', height: 3, width: 2 },
-    { src: '/img/asia_final/t02.JPG', height: 2, width: 3 },
+    // { src: '/img/asia_final/t02.JPG', height: 2, width: 3 },
+    { src: '/img/asia_final/t03.JPG', height: 2, width: 3 },
     // start elephants
     { src: '/img/asia_final/t05.JPG', height: 2, width: 3, full: true },
     { src: '/img/asia_final/t06.JPG', height: 2, width: 3 },
@@ -126,7 +131,6 @@ const THAILAND = [
     { src: '/img/asia_final/t36.JPG', height: 2, width: 3, full: true },
     
     { src: '/img/asia_final/t35.JPG', height: 3, width: 2 },
-    // { src: '/img/asia_final/t03.JPG', height: 2, width: 3 },
     { src: '/img/asia_final/t44.JPG', height: 2, width: 3 },
 
     { src: '/img/asia_final/t37.JPG', height: 2, width: 3 },
@@ -166,7 +170,6 @@ const THAILAND = [
     { src: '/img/asia_final/t64.JPG', height: 2, width: 3 },
     { src: '/img/asia_final/t63.JPG', height: 1, width: 1 },
     
-    { src: '/img/asia_final/t54.JPG', height: 2, width: 3, full: true },
     // { src: '/img/asia_final/t65.JPG', height: 2, width: 3 },
     { src: '/img/asia_final/t69.JPG', height: 2, width: 3 },
     
