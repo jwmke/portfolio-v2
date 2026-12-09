@@ -80,7 +80,7 @@ const VIETNAM = [
     { src: '/img/asia_final/v44.JPG', height: 4, width: 5 },
     { src: '/img/asia_final/v45.JPG', height: 2, width: 3 },
     
-    { src: '/img/asia_final/v03.jpg', height: 2, width: 3, full: true },
+    { src: '/img/asia_final/v03.JPG', height: 2, width: 3, full: true },
 ];
 const THAILAND = [
     { src: '/img/asia_final/t54.JPG', height: 2, width: 3, full: true },
